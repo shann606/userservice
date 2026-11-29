@@ -34,3 +34,4 @@ logging:
         "[org.hibernate.type.descriptor.sql.BasicBinder]": debug
         "[com.exp.userservice]": debug
         "[com.zaxxer.hikari]": warn
+
